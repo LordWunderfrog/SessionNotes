@@ -1,0 +1,59 @@
+{
+  "elements": {
+    "Nemeia": {
+      "name": "Nemeia",
+      "description": "Elven ranger, party leader"
+    },
+    "Caol": {
+      "name": "Caol", 
+      "description": "Human wizard, bookish and cautious"
+    },
+    "Aetheldar": {
+      "name": "Aetheldar",
+      "description": "Dwarven cleric, healer and moral compass"
+    },
+    "Dúlta": {
+      "name": "Dúlta",
+      "description": "Halfling rogue, sneaky and quick-witted"
+    },
+    "Gra": {
+      "name": "Gra",
+      "description": "Half-orc barbarian, strong and loyal"
+    },
+    "Merrow": {
+      "name": "Merrow",
+      "description": "Tiefling warlock, mysterious and powerful"
+    },
+    "Fionnghal": {
+      "name": "Fionnghal",
+      "description": "Elven druid, nature-focused and wise"
+    },
+    "Ronan": {
+      "name": "Ronan",
+      "description": "Human fighter, experienced warrior"
+    },
+    "Garguath": {
+      "name": "Garguath",
+      "description": "Dragon, ancient and powerful"
+    },
+    "Fir Isles": {
+      "name": "Fir Isles",
+      "description": "Mountainous island chain, home region of the party"
+    },
+    "Sasanaigh": {
+      "name": "Sasanaigh",
+      "description": "Invading empire from the mainland"
+    },
+    "Eire": {
+      "name": "Eire",
+      "description": "Mainland kingdom, origin of the Sasanaigh"
+    }
+  },
+  "session_settings": {
+    "summary_instructions": "Create a detailed narrative summary focusing on character development and key plot points. Include important combat encounters but skip routine dice rolls. Highlight character interactions and important decisions made during the session.",
+    "llm_parameters": {
+      "max_tokens": 2000,
+      "temperature": 0.7
+    }
+  }
+}
